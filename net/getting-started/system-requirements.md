@@ -43,7 +43,7 @@ GroupDocs.Total for .NET supports .NET as follows:
 * .NET Framework 3.5 (out of support since 22.3)
 * .NET Framework 2.0 (out of support since 22.3)
 
-Se complete list of package versions in the [Installation](/total/net/installation) topic.
+See complete list of package versions in the [Installation](/total/net/installation) topic.
 
 ## Supported Operating Systems
 
