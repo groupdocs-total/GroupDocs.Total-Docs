@@ -131,6 +131,43 @@ family:
           links:
             - title: GroupDocs.Total for Python via .NET
               url: https://github.com/groupdocs-total/GroupDocs.Total-for-Python-via-.NET
+    - key: mcp
+      samples: https://github.com/groupdocs-total/GroupDocs.Total.Mcp
+      sections:
+        - kind: start
+          title: Getting started
+          description: One MCP server with the combined GroupDocs toolset — convert, compare, redact, sign, watermark — locally
+          links:
+            - title: Quick start
+              url: /total/mcp/getting-started/
+            - title: Install for .NET
+              url: /total/net/mcp/
+            - title: Licensing
+              url: /total/mcp/getting-started/licensing/
+            - title: Troubleshooting & FAQ
+              url: /total/mcp/troubleshooting-faq/
+            - title: All GroupDocs MCP servers
+              url: /total/mcp/servers/
+        - kind: guide
+          title: Use cases
+          description: One prompt per scenario — files never leave your machine
+          links:
+            - title: Convert, then watermark
+              url: /total/mcp/use-cases/convert-and-watermark-in-one-conversation/
+            - title: Compare, then redact
+              url: /total/mcp/use-cases/compare-then-redact-before-sharing/
+            - title: Parse, then sign
+              url: /total/mcp/use-cases/sign-a-document-with-data-read-from-it/
+            - title: Build a disclosure pack
+              url: /total/mcp/use-cases/build-a-disclosure-pack-with-one-server/
+        - kind: code
+          title: Open source
+          description: Server source, installer, and integration tests on GitHub
+          links:
+            - title: GroupDocs.Total.Mcp server
+              url: https://github.com/groupdocs-total/GroupDocs.Total.Mcp
+            - title: Integration tests
+              url: https://github.com/groupdocs-total/GroupDocs.Total.Mcp.Tests
   demos:
     - kind: docker
       title: GroupDocs.Total for .NET at DockerHub
