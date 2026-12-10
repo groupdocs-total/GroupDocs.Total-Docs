@@ -58,7 +58,7 @@ docker pull ghcr.io/groupdocs-total/total-net-mcp:latest
 
 ## Pinning a version
 
-`:latest` resolves to the newest release whenever the container starts. For shared or committed configurations, pin the tag — `ghcr.io/groupdocs-total/total-net-mcp:26.12.0`.
+`:latest` resolves to the newest release whenever the container starts. For shared or committed configurations, pin the tag — `ghcr.io/groupdocs-total/total-net-mcp:26.12.1`.
 
 ## Verifying an installation end-to-end
 

@@ -7,7 +7,7 @@ description: "The signature_search_digital_signatures tool of the GroupDocs.Tota
 keywords: signature_search_digital_signatures MCP tool, GroupDocs.Total MCP, find digital signature PDF AI agent, certificate signer MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

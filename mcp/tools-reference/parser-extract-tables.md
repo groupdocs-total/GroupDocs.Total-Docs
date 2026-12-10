@@ -7,7 +7,7 @@ description: "The parser_extract_tables tool of the GroupDocs.Total MCP server: 
 keywords: parser_extract_tables MCP tool, GroupDocs.Total MCP, extract tables from PDF AI agent, table to JSON MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

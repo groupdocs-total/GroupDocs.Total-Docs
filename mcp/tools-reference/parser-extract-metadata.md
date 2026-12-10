@@ -7,7 +7,7 @@ description: "The parser_extract_metadata tool of the GroupDocs.Total MCP server
 keywords: parser_extract_metadata MCP tool, GroupDocs.Total MCP, extract document properties AI agent, PDF metadata MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

@@ -7,7 +7,7 @@ description: "The annotation_import_annotations tool of the GroupDocs.Total MCP 
 keywords: annotation_import_annotations MCP tool, GroupDocs.Total MCP, import annotations XML AI agent, copy comments between documents MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

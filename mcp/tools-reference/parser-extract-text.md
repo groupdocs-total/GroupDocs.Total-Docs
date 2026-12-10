@@ -7,7 +7,7 @@ description: "The parser_extract_text tool of the GroupDocs.Total MCP server: ex
 keywords: parser_extract_text MCP tool, GroupDocs.Total MCP, extract text from PDF AI agent, read document text MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

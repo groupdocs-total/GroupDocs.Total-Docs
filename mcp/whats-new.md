@@ -9,7 +9,11 @@ productName: GroupDocs.Total MCP Server
 toc: True
 ---
 
-Every published release of the GroupDocs.Total MCP server, newest first. The latest is **26.12.0**. Each version heading opens its GitHub release with the full notes; the source of this page is the [changelog](https://github.com/groupdocs-total/GroupDocs.Total.Mcp/tree/main/changelog) of the server repository.
+Every published release of the GroupDocs.Total MCP server, newest first. The latest is **26.12.1**. Each version heading opens its GitHub release with the full notes; the source of this page is the [changelog](https://github.com/groupdocs-total/GroupDocs.Total.Mcp/tree/main/changelog) of the server repository.
+
+## [26.12.1](https://github.com/groupdocs-total/GroupDocs.Total.Mcp/releases/tag/26.12.1)
+
+* Product page and documentation links on every public surface
 
 ## [26.12.0](https://github.com/groupdocs-total/GroupDocs.Total.Mcp/releases/tag/26.12.0)
 

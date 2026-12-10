@@ -7,7 +7,7 @@ description: "The signature_search_qr_codes tool of the GroupDocs.Total MCP serv
 keywords: signature_search_qr_codes MCP tool, GroupDocs.Total MCP, read QR code signature AI agent, decode QR in PDF MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

@@ -7,7 +7,7 @@ description: "The signature_sign tool of the GroupDocs.Total MCP server: signs w
 keywords: signature_sign MCP tool, GroupDocs.Total MCP, sign PDF AI agent, QR code signature MCP, digital signature
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

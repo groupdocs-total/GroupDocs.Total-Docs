@@ -73,7 +73,7 @@ Ask your agent *"is the Total server licensed?"*. The [`get_license_status`]({{<
 {
   "mode": "evaluation",
   "licensed": false,
-  "server": { "name": "GroupDocs.Total.Mcp", "version": "26.12.0" },
+  "server": { "name": "GroupDocs.Total.Mcp", "version": "26.12.1" },
   "engine": { "name": "GroupDocs.Total", "version": "26.6" },
   "note": "No license configured — output may carry evaluation limitations. ..."
 }

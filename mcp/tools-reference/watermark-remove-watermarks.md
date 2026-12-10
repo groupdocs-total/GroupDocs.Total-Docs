@@ -7,7 +7,7 @@ description: "The watermark_remove_watermarks tool of the GroupDocs.Total MCP se
 keywords: watermark_remove_watermarks MCP tool, GroupDocs.Total MCP, remove watermark AI agent, delete watermark PDF MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

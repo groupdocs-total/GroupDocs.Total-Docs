@@ -7,7 +7,7 @@ description: "The redaction_redact_image_area tool of the GroupDocs.Total MCP se
 keywords: redaction_redact_image_area MCP tool, GroupDocs.Total MCP, redact area of PDF AI agent, black out region MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

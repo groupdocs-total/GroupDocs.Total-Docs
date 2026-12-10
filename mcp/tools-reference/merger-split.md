@@ -7,7 +7,7 @@ description: "The merger_split tool of the GroupDocs.Total MCP server: extracts 
 keywords: merger_split MCP tool, GroupDocs.Total MCP, split PDF AI agent, extract pages MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

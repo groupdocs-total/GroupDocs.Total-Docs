@@ -7,7 +7,7 @@ description: "The merger_merge tool of the GroupDocs.Total MCP server: merges 2-
 keywords: merger_merge MCP tool, GroupDocs.Total MCP, merge PDFs AI agent, combine documents MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

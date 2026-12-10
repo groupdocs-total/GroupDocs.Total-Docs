@@ -77,12 +77,12 @@ docker run --rm -i --network none \
   -v /srv/case-2026-117:/data \
   -v /srv/licenses:/license:ro \
   -e GROUPDOCS_LICENSE_PATH=/license/GroupDocs.Total.lic \
-  ghcr.io/groupdocs-total/total-net-mcp:26.12.0
+  ghcr.io/groupdocs-total/total-net-mcp:26.12.1
 ```
 
 * **`--network none`** — the container cannot reach anything. It rules out metered licensing, so use a license file.
 * **Mount one folder per job**, not your home directory: the container sees what you give it and nothing else — a tighter boundary than a process running as your user.
-* **Pin the tag** (`:26.12.0`, not `:latest`) so a release cannot change behaviour under a running workflow.
+* **Pin the tag** (`:26.12.1`, not `:latest`) so a release cannot change behaviour under a running workflow.
 * **License read-only** at `/license`.
 * On Linux, run with `--user` matching the owner of the folder.
 

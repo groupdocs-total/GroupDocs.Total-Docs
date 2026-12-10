@@ -7,7 +7,7 @@ description: "The get_license_status tool of the GroupDocs.Total MCP server: rep
 keywords: get_license_status MCP tool, GroupDocs.Total MCP, check MCP server license, metered consumption MCP, evaluation mode check
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 
@@ -40,7 +40,7 @@ Evaluation mode — nothing configured:
 {
   "mode": "evaluation",
   "licensed": false,
-  "server": { "name": "GroupDocs.Total.Mcp", "version": "26.12.0" },
+  "server": { "name": "GroupDocs.Total.Mcp", "version": "26.12.1" },
   "engine": { "name": "GroupDocs.Total", "version": "26.6" },
   "note": "No license configured — output may carry evaluation limitations. ..."
 }
@@ -56,7 +56,7 @@ Metered mode — both keys accepted:
   "licensed": true,
   "source": "metered-keys",
   "consumption": { "quantity": 1234.5678, "credit": 9642.0 },
-  "server": { "name": "GroupDocs.Total.Mcp", "version": "26.12.0" },
+  "server": { "name": "GroupDocs.Total.Mcp", "version": "26.12.1" },
   "engine": { "name": "GroupDocs.Total", "version": "26.6" }
 }
 ```

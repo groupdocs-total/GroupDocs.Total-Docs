@@ -21,7 +21,7 @@ Everything needed to **install and run** the GroupDocs.Total MCP server on the .
 |---|---|
 | Container image | `ghcr.io/groupdocs-total/total-net-mcp` ([GHCR](https://github.com/orgs/groupdocs-total/packages/container/package/total-net-mcp)) |
 | One-command run | `docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-total/total-net-mcp:latest` |
-| Current version | **26.12.0** (tagged `:latest` and `:26.12.0`) |
+| Current version | **26.12.1** (tagged `:latest` and `:26.12.1`) |
 | Prerequisites | Docker. No .NET SDK — the runtime and every native library are inside the image |
 | Architectures | linux/amd64 + linux/arm64 (Apple Silicon native) |
 | Tools | thirty-nine, from the GroupDocs products the image bundles — [tools reference]({{< ref "total/mcp/tools-reference/_index.md" >}}) |

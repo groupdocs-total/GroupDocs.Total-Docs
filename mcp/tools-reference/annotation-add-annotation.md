@@ -7,7 +7,7 @@ description: "The annotation_add_annotation tool of the GroupDocs.Total MCP serv
 keywords: annotation_add_annotation MCP tool, GroupDocs.Total MCP, annotate PDF with AI agent, add comment to document MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

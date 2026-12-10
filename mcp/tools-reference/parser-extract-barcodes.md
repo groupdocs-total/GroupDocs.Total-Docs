@@ -7,7 +7,7 @@ description: "The parser_extract_barcodes tool of the GroupDocs.Total MCP server
 keywords: parser_extract_barcodes MCP tool, GroupDocs.Total MCP, read barcode from PDF AI agent, decode QR code MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

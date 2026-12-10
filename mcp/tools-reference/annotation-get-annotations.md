@@ -7,7 +7,7 @@ description: "The annotation_get_annotations tool of the GroupDocs.Total MCP ser
 keywords: annotation_get_annotations MCP tool, GroupDocs.Total MCP, list PDF annotations AI agent, read document comments MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

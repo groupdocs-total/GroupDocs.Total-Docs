@@ -7,7 +7,7 @@ description: "The redaction_redact_text tool of the GroupDocs.Total MCP server: 
 keywords: redaction_redact_text MCP tool, GroupDocs.Total MCP, redact text AI agent, regex redaction PDF Word MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

@@ -7,7 +7,7 @@ description: "The redaction_redact_annotations tool of the GroupDocs.Total MCP s
 keywords: redaction_redact_annotations MCP tool, GroupDocs.Total MCP, redact PDF comments AI agent, remove annotation text MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 

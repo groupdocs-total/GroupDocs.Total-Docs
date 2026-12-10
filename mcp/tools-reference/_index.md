@@ -7,11 +7,11 @@ description: "Complete reference of every tool the GroupDocs.Total MCP server ex
 keywords: GroupDocs Total MCP tools, combined document tools for AI agents, convert watermark redact sign MCP tools, MCP tools reference
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.0
+serverVersion: 26.12.1
 toc: True
 ---
 
-Complete reference of every tool the GroupDocs.Total MCP server exposes to AI agents, with parameters, example prompts, and results. Captured from a live `tools/list` call against server version **26.12.0** (raw capture: `tools-list.generated.json` in this section's source).
+Complete reference of every tool the GroupDocs.Total MCP server exposes to AI agents, with parameters, example prompts, and results. Captured from a live `tools/list` call against server version **26.12.1** (raw capture: `tools-list.generated.json` in this section's source).
 
 | Tool | What it does |
 |---|---|
