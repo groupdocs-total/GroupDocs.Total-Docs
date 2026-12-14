@@ -24,13 +24,13 @@ Prerequisites named in `CLAUDE.md`: `hugo-extended`, `postcss`, `postcss-cli`, `
 - groupId: `com.groupdocs`
 - artifactId: `groupdocs-total`
 - Repository: https://releases.groupdocs.com/java/repo/
-- Examples pin seen in the Java examples repo: 26.11
-- Latest suite version: 26.11
+- Examples pin seen in the Java examples repo: 26.12
+- Latest suite version: 26.12
 
 ## Node.js via Java package
 
-- npm: `@groupdocs/groupdocs.total` (https://www.npmjs.com/package/@groupdocs/groupdocs.total), version 26.11.0
-- Downloads `groupdocs-total-nodejs-26.11.jar` from the GroupDocs Java repository on install
+- npm: `@groupdocs/groupdocs.total` (https://www.npmjs.com/package/@groupdocs/groupdocs.total), version 26.12.0
+- Downloads `groupdocs-total-nodejs-26.12.jar` from the GroupDocs Java repository on install
 
 ## Python package
 

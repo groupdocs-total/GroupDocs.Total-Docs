@@ -56,7 +56,7 @@ Define GroupDocs.Total for Java API dependency in your `pom.xml`:
     <dependency>
         <groupId>com.groupdocs</groupId>
         <artifactId>groupdocs-total</artifactId>
-        <version>26.11</version> 
+        <version>26.12</version> 
     </dependency>
 </dependencies>
 ```
@@ -97,7 +97,7 @@ public class App {
 {{< /tab >}}
 {{< tab "groupdocs-total.jar" >}}
 {{< tab-text >}}
-`groupdocs-total.jar` is GroupDocs.Total for Java JAR file e.g., [groupdocs-total-26.11.jar](https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-total/26.11/groupdocs-total-26.11.jar).
+`groupdocs-total.jar` is GroupDocs.Total for Java JAR file e.g., [groupdocs-total-26.12.jar](https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-total/26.12/groupdocs-total-26.12.jar).
 {{< /tab-text >}}
 {{< /tab >}}
 {{< /tabs >}}

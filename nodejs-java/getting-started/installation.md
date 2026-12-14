@@ -89,7 +89,7 @@ node check.js
 You can download a package archive from [GroupDocs.Releases](https://releases.groupdocs.com/total/nodejs-java/#direct-download) and add it to your app. After downloading the `.tgz` file, install it locally:
 
 ```bash
-npm install ./groupdocs-groupdocs.total-26.11.0.tgz
+npm install ./groupdocs-groupdocs.total-26.12.0.tgz
 ```
 
 
