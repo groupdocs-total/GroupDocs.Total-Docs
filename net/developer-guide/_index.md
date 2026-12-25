@@ -33,7 +33,7 @@ These pages are a starting point, not a reference. Once you know which API you n
 | [Editor]({{< ref "/total/net/developer-guide/editor.md" >}}) | Round-trip a document through HTML for a web editor | `Editor` |
 | [Annotation]({{< ref "/total/net/developer-guide/annotation.md" >}}) | Add review markup and read it back | `Annotator` |
 
-GroupDocs.Classification is not part of GroupDocs.Total and is not covered here.
+GroupDocs.Total also includes GroupDocs.Markdown, which converts documents to Markdown. See the [GroupDocs.Markdown documentation](https://docs.groupdocs.com/markdown/net/) for examples. GroupDocs.Classification is not part of GroupDocs.Total.
 
 Most of these follow the same shape — open a file, do one thing, save. Three do not, and their pages
 explain why: **Search** works on a folder rather than a file and indexes before it queries,

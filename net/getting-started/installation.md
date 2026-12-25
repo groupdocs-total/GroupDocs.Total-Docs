@@ -61,6 +61,7 @@ You can also use GroupDocs.Total with .NET Framework 2.0 (Visual Studio 2005-200
 
 | Package version | Target frameworks |
 | --- | --- |
+| [26.12](https://www.nuget.org/packages/GroupDocs.Total/26.12) | .NET 6.0 |
 | [26.6](https://www.nuget.org/packages/GroupDocs.Total/26.6) | .NET 6.0 |
 | [26.4](https://www.nuget.org/packages/GroupDocs.Total/26.4) | .NET 6.0 |
 | [26.3](https://www.nuget.org/packages/GroupDocs.Total/26.3) | .NET 6.0 |
@@ -154,6 +155,7 @@ You can also use GroupDocs.Total with .NET Framework 2.0 (Visual Studio 2005-200
 
 | Package version | Target frameworks |
 | --- | --- |
+| [26.12.0](https://www.nuget.org/packages/GroupDocs.Total.NETFramework/26.12.0) | .NET Framework 4.6.2 |
 | [26.6.0](https://www.nuget.org/packages/GroupDocs.Total.NETFramework/26.6.0) | .NET Framework 4.6.2 |
 | [26.4.0](https://www.nuget.org/packages/GroupDocs.Total.NETFramework/26.4.0) | .NET Framework 4.6.2 |
 | [26.3.0](https://www.nuget.org/packages/GroupDocs.Total.NETFramework/26.3.0) | .NET Framework 4.6.2 |
@@ -249,6 +251,15 @@ dotnet add package GroupDocs.Total.NETFramework
 ```
 {{< /tab >}}
 {{< /tabs >}}
+
+## Binding redirects for .NET Framework
+
+`GroupDocs.Total.NETFramework` needs binding redirects for some of its dependencies. Without them, some operations, such as comparing text files, rendering CAD drawings, or recognizing text, fail with a `FileLoadException`.
+
+* **Projects with a `packages.config` file**: starting with version 26.12, NuGet adds the redirects to `app.config` or `web.config` when it installs the package.
+* **Projects with `PackageReference`, and projects that use the DLL from the ZIP archive**: add the redirects yourself. Visual Studio generates only some of them. Copy them from the **Binding Redirects** section of the [package page](https://www.nuget.org/packages/GroupDocs.Total.NETFramework#readme-body-tab).
+
+The redirects belong to one version of the package, so replace them when you update it. Remove redirects for `System.ValueTuple` and `System.IO.Compression`, which the package page listed for earlier versions: in applications for .NET Framework 4.7.2 and later, the files they point to do not exist.
 
 ## Download GroupDocs.Total from the official website
 

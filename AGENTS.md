@@ -19,6 +19,12 @@ Prerequisites named in `CLAUDE.md`: `hugo-extended`, `postcss`, `postcss-cli`, `
 
 `common/` is a git submodule and is gitignored. The scripts copy platform content into `common/content/total/` and start Hugo.
 
+## .NET packages
+
+- NuGet, version 26.12.0: `GroupDocs.Total` (https://www.nuget.org/packages/GroupDocs.Total/) for .NET 6 and later, `GroupDocs.Total.NETFramework` (https://www.nuget.org/packages/GroupDocs.Total.NETFramework/) for .NET Framework 4.6.2 and later
+- Both hold one assembly with all 14 products. Code uses the namespaces of the products (`GroupDocs.Conversion`, `GroupDocs.Viewer`, ...).
+- On Linux, some products need `libgdiplus` and fonts, see `net/getting-started/running-in-docker.md`
+
 ## Java package
 
 - groupId: `com.groupdocs`
@@ -40,6 +46,11 @@ Prerequisites named in `CLAUDE.md`: `hugo-extended`, `postcss`, `postcss-cli`, `
 
 ## Useful paths
 
+- `net/_index.md` - .NET section home
+- `net/getting-started/installation.md`
+- `net/getting-started/system-requirements.md`
+- `net/getting-started/supported-document-formats.md`
+- `net/getting-started/running-in-docker.md`
 - `java/_index.md` - Java section home
 - `java/getting-started/installation.md`
 - `java/getting-started/supported-document-formats.md`

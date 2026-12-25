@@ -45,7 +45,7 @@
     "type": "text",
     "file": "comparison-list-changes.txt",
     "path": "developer-guide/comparison/ComparisonListChanges/comparison-list-changes.txt",
-    "preview": "Changes found: 7\n0. Deleted | source: 'The vendor shall deliver the completed remediation plan by 30 June 2026.' | target: 'The vendor shall deliver the completed remediation plan by 31 August 2026.'\n1. Inserted | source: 'The vendor shall deliver the completed remediation plan by 30 June 2026.' | target: 'The vendor shall deliver the completed remediation plan by 31 August 2026.'\n2. Inserted | source: 'The vendor shall deliver the completed remediation plan by 30 June 2026.' | target: 'The vend\n[TRUNCATED]",
+    "preview": "Changes found: 7\n0. Deleted | source: 'The vendor shall deliver the completed remediation plan by 30 June 2026.' | target: 'The vendor shall deliver the completed remediation plan by 31 August 2026.'\n1. Inserted | source: 'The vendor shall deliver the completed remediation plan by 30 June 2026.' | target: 'The vendor shall deliver the completed remediation plan by 31 August 2026.'\n[TRUNCATED]",
     "function": "ComparisonListChanges"
   },
   "comparison-accept-reject": {

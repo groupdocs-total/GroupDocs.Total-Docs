@@ -21,6 +21,10 @@ GroupDocs.Total for .NET supports .NET as follows:
 
 ### .NET
 
+* .NET 10
+* .NET 9
+* .NET 8
+* .NET 7
 * .NET 6
 * .NET 5 (out of support since 23.9)
 
@@ -33,6 +37,7 @@ GroupDocs.Total for .NET supports .NET as follows:
 * .NET Framework 4.8.1
 * .NET Framework 4.8
 * .NET Framework 4.7.2
+* .NET Framework 4.7.1
 * .NET Framework 4.7
 * .NET Framework 4.6.2
 * .NET Framework 4.6.0 (out of support since 23.8)
@@ -43,24 +48,20 @@ GroupDocs.Total for .NET supports .NET as follows:
 * .NET Framework 3.5 (out of support since 22.3)
 * .NET Framework 2.0 (out of support since 22.3)
 
-Se complete list of package versions in the [Installation](/total/net/installation) topic.
+See the complete list of package versions in the [Installation](/total/net/installation) topic.
 
 ## Supported Operating Systems
 
-GroupDocs.Total for .NET can be used on any 32-bit or 64-bit operating system where .NET Framework or .NET runtime is installed including, but not limited to:
+GroupDocs.Total for .NET runs on the operating systems that support your target framework:
 
 ### Windows
 
-* Microsoft Windows Server 2003 and later
-* Microsoft Windows XP (x64, x86)
-* Microsoft Windows Vista (x64, x86)
-* Microsoft Windows 7, 8, 8.1 (x64, x86)
-* Microsoft Windows 10 (x64, x86)
-* Microsoft Windows 11 (x64)
+* .NET Framework 4.6.2 and later: Windows 7 SP1, 8.1, 10, and 11; Windows Server 2008 R2 SP1 and later (x64, x86). See [.NET Framework system requirements](https://learn.microsoft.com/en-us/dotnet/framework/get-started/system-requirements).
+* .NET 6 and later: the Windows versions that support your .NET version (x64, x86). See the supported OS lists for [.NET 10](https://github.com/dotnet/core/blob/main/release-notes/10.0/supported-os.md), [.NET 8](https://github.com/dotnet/core/blob/main/release-notes/8.0/supported-os.md), and [.NET 6](https://github.com/dotnet/core/blob/main/release-notes/6.0/supported-os.md).
 
 ### Linux
 
-* Linux (Ubuntu, OpenSUSE, CentOS and others)
+* .NET 6 and later: Ubuntu, Debian, OpenSUSE, CentOS and others (x64, ARM64)
 
 {{< alert style="info" >}}
 See details on additional requirements for Linux in the [Running in Docker](/total/net/running-in-docker) topic.
@@ -68,7 +69,7 @@ See details on additional requirements for Linux in the [Running in Docker](/tot
 
 ### Mac
 
-* Mac OS X
+* .NET 6 and later: macOS (x64, ARM64)
 
 ## Development Environments
 

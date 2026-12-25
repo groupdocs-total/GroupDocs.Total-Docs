@@ -14,14 +14,14 @@ toc: True
 GroupDocs.Merger combines documents and rearranges their pages — join, split, extract, remove, reorder, rotate — and manages document passwords. It works on Word, PDF, spreadsheets, presentations, images and archives.
 
 {{< alert style="warning" >}}
-**`Save` needs an absolute output path.** Given a relative one it does nothing at all — no file, no exception, no error code:
+**Give `Save` a path with a folder.** A bare file name does not go to the current folder, but to a folder named `Output` next to the application:
 
 ```csharp
-merger.Save("merged.docx");                    // returns cleanly, writes nothing
-merger.Save(Path.GetFullPath("merged.docx"));  // writes the file
+merger.Save("merged.docx");                    // writes Output/merged.docx next to the application
+merger.Save(Path.GetFullPath("merged.docx"));  // writes merged.docx to the current folder
 ```
 
-Input paths passed to the constructor and to `Join` may be relative. Only the output path must be absolute, which is why every example below wraps it in `Path.GetFullPath`.
+Input paths passed to the constructor and to `Join` may be relative, and so may an output path that names a folder, such as `./merged.docx`. The examples below wrap the output path in `Path.GetFullPath`.
 {{< /alert >}}
 
 ## Join two documents

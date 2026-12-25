@@ -4,6 +4,16 @@ Hugo sources for https://docs.groupdocs.com/total/.
 
 Platform folders: net, java, nodejs-java, python-net. Do not delete them.
 
+.NET packages: GroupDocs.Total (.NET 6 and later) and GroupDocs.Total.NETFramework (.NET Framework 4.6.2 and later) on NuGet
+.NET docs: https://docs.groupdocs.com/total/net/
+
+Start here for .NET:
+
+- net/_index.md
+- net/getting-started/installation.md
+- net/getting-started/supported-document-formats.md
+- net/getting-started/running-in-docker.md
+
 Java package: com.groupdocs:groupdocs-total
 Maven repository: https://releases.groupdocs.com/java/repo/
 Java docs: https://docs.groupdocs.com/total/java/
@@ -26,6 +36,7 @@ Start here for Python:
 
 Build: build_docs.cmd or bash build_docs.sh. See CLAUDE.md.
 Product page: https://products.groupdocs.com/total/
+.NET examples: https://github.com/groupdocs-total/GroupDocs.Total-for-.NET
 Java examples: https://github.com/groupdocs-total/GroupDocs.Total-for-Java
 Python examples: https://github.com/groupdocs-total/GroupDocs.Total-for-Python-via-.NET
 MCP (link only): https://github.com/groupdocs-total/GroupDocs.Total.Mcp

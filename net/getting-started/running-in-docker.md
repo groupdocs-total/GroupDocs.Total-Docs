@@ -22,7 +22,7 @@ If the target framework is .NET 6 or over, due to limitations in the System.Draw
 </ItemGroup>
 ```
 
-or you can also add `runtimeconfig.json` file to the root of you project 
+or you can also add a `runtimeconfig.template.json` file to the root of your project 
 
 ```json
 {
@@ -36,7 +36,7 @@ or you can also add `runtimeconfig.json` file to the root of you project
 When using GroupDocs.Total in Linux environment, the following packages should be installed as they are required for the proper library work:
 
 1. **libgdiplus** - is the Mono library that provides a GDI+-compatible API on non-Windows operating systems.
-2. **libx11-dev** - Needed for drawing functions (image/font rendering).
+2. **libfontconfig1** - Needed by the native libraries that render text, for example in presentations.
 3. **fontconfig** - Enables font lookup for text rendering with System.Drawing.
 4. **ttf-mscorefonts-installer** - package with Microsoft compatible fonts, required for GroupDocs.Total.
  
@@ -44,13 +44,13 @@ To install packages on Debian-based Linux distributions use [apt-get](https://wi
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y libgdiplus libx11-dev fontconfig ttf-mscorefonts-installer
+sudo apt-get install -y libgdiplus libfontconfig1 fontconfig ttf-mscorefonts-installer
 ```
 
-In case packages are not available, you can add the contrib repository:
+Debian has the font package in its `contrib` section. For Docker images based on Debian, such as Microsoft's .NET 8 and .NET 9 images, add this line to the Dockerfile before you install the packages. Images based on Ubuntu, such as the .NET 10 image, don't need it:
 
 ```bash
-RUN sed -i'.bak' 's/$/ contrib/' /etc/apt/sources.list
+RUN sed -i 's/^Components: main$/Components: main contrib/' /etc/apt/sources.list.d/*.sources
 ```
 
 ## Basic Example
@@ -77,28 +77,30 @@ The sample application has the following folder structure:
 └── 📄 BasicExample.sln          # Visual Studio solution file
 ```
 
-We're using the official Microsoft .NET 6 SDK image to build and run the application. This approach provides a complete development environment with all necessary tools. Here are the most essential parts:
+We're using the official Microsoft .NET 10 SDK image to build and run the application. This approach provides a complete development environment with all necessary tools. Here are the most essential parts:
 
 {{< tabs "example1" >}}
 
 {{< tab "Dockerfile" >}}  
 {{< highlight dockerfile "" >}}
-FROM mcr.microsoft.com/dotnet/sdk:6.0
+FROM mcr.microsoft.com/dotnet/sdk:10.0
 WORKDIR /app
 
-# Install dependencies
-RUN sed -i'.bak' 's/$/ contrib/' /etc/apt/sources.list
-RUN apt update && apt install -y \
+# Install dependencies. The echo line accepts Microsoft's license for the fonts.
+RUN apt-get update \
+ && echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | debconf-set-selections \
+ && apt-get install -y \
     libgdiplus \
-    libx11-dev \
+    libfontconfig1 \
     fontconfig \
-    ttf-mscorefonts-installer
+    ttf-mscorefonts-installer \
+ && fc-cache -f
 
 # Copy the app
 COPY . .
 
 # Run the app
-ENTRYPOINT ["dotnet", "run", "--framework", "net6.0", "--verbosity", "normal"]
+ENTRYPOINT ["dotnet", "run", "--framework", "net10.0", "--verbosity", "normal"]
 {{< /highlight >}}
 {{< /tab >}}
 
@@ -108,17 +110,20 @@ using System.IO;
 using GroupDocs.Conversion;
 using GroupDocs.Conversion.Options.Convert;
 
-// Set the license (Optional)
+// Set the license (optional)
 string licensePath = Path.GetFullPath("./GroupDocs.Total.lic");
-License license = new License();
-license.SetLicense(licensePath);
+if (File.Exists(licensePath))
+{
+    GroupDocs.Total.License.SetLicense(licensePath);
+}
 
 // Initialize convert options and converter
 PdfConvertOptions options = new PdfConvertOptions();
-Converter converter = new Converter("./business-plan.docx");
-
-// Convert and save file
-converter.Convert("./output/business-plan.pdf", options);
+using (Converter converter = new Converter("./business-plan.docx"))
+{
+    // Convert and save file
+    converter.Convert("./output/business-plan.pdf", options);
+}
 {{< /highlight >}}
 {{< /tab >}}
 
@@ -128,7 +133,7 @@ converter.Convert("./output/business-plan.pdf", options);
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
@@ -137,7 +142,7 @@ converter.Convert("./output/business-plan.pdf", options);
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="GroupDocs.Total" Version="26.6.0" />
+    <PackageReference Include="GroupDocs.Total" Version="26.12.0" />
   </ItemGroup>
 
 </Project>

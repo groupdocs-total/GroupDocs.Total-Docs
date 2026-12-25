@@ -88,7 +88,6 @@ using (Comparer comparer = new Comparer("contract-v1.docx"))
 Changes found: 7
 0. Deleted | source: 'The vendor shall deliver the completed remediation plan by 30 June 2026.' | target: 'The vendor shall deliver the completed remediation plan by 31 August 2026.'
 1. Inserted | source: 'The vendor shall deliver the completed remediation plan by 30 June 2026.' | target: 'The vendor shall deliver the completed remediation plan by 31 August 2026.'
-2. Inserted | source: 'The vendor shall deliver the completed remediation plan by 30 June 2026.' | target: 'The vend
 [TRUNCATED]
 ```
 [Download full output](/total/net/_output_files/developer-guide/comparison/ComparisonListChanges/comparison-list-changes.txt)
