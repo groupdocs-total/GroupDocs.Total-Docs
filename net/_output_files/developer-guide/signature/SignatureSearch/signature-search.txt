@@ -1,0 +1,2 @@
+Signatures found: 1
+Type: QR, text: Approved by John Smith, page: 1

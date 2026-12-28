@@ -1,0 +1,5 @@
+# Sample inputs, outputs and their previews are stored byte for byte: the previews are named by the hash of their
+# file, and a checkout must not change the line endings of the text outputs, the preview pages and their JSON.
+net/_sample_files/** -text
+net/_output_files/** -text
+net/_preview/** -text

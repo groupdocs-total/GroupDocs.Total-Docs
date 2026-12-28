@@ -81,7 +81,12 @@ using (Watermarker watermarker = new Watermarker("contract.pdf"))
 {{< /tab >}}
 {{< tab "contract.pdf" >}}
 {{< tab-text >}}
-`contract.pdf` and `logo.png` are the sample files used in this example. Download [contract.pdf](/total/net/_sample_files/contract.pdf) and [logo.png](/total/net/_sample_files/logo.png).
+`contract.pdf` is a sample file used in this example. Click [here](/total/net/_sample_files/contract.pdf) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "logo.png" >}}
+{{< tab-text >}}
+`logo.png` is a sample file used in this example. Click [here](/total/net/_sample_files/logo.png) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "watermark-add-image.pdf" >}}  

@@ -149,10 +149,17 @@ using (Converter converter = new Converter("./business-plan.docx"))
 {{< /highlight >}}
 {{< /tab >}}
 
-{{< tab "business-plan.docx" >}}  
+{{< tab "business-plan.docx" >}}
 {{< tab-text >}}
-Sample input file: [Download business-plan.docx](/total/net/_sample_files/getting-started/running-in-docker/business-plan.docx)
+`business-plan.docx` is the sample file used in this example. Click [here](/total/net/_sample_files/getting-started/running-in-docker/business-plan.docx) to download it.
 {{< /tab-text >}}
+{{< /tab >}}
+
+{{< tab "business-plan.pdf" >}}  
+```text
+Binary file (PDF, 273 KB)
+```
+[Download full output](/total/net/_output_files/getting-started/running-in-docker/business-plan.pdf)
 {{< /tab >}}
 
 {{< /tabs >}}
@@ -185,7 +192,7 @@ docker run -it --rm -v $(pwd)/output:/app/output groupdocs-total:basic-example
 {{< /tab >}}
 {{< /tabs >}}
 
-The application creates the output `business-plan.pdf` file and places it into the `output` folder on your host machine. You can download expected output file from [here](/total/net/_sample_files/getting-started/running-in-docker/business-plan.pdf).
+The application creates the output `business-plan.pdf` file and places it into the `output` folder on your host machine. You can download expected output file from [here](/total/net/_output_files/getting-started/running-in-docker/business-plan.pdf).
 
 ### Command Explanation
 

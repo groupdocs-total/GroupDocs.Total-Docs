@@ -36,7 +36,12 @@ using (Comparer comparer = new Comparer("contract-v1.docx"))
 {{< /tab >}}
 {{< tab "contract-v1.docx" >}}
 {{< tab-text >}}
-`contract-v1.docx` and `contract-v2.docx` are the sample files used in this example. Download [contract-v1.docx](/total/net/_sample_files/contract-v1.docx) and [contract-v2.docx](/total/net/_sample_files/contract-v2.docx).
+`contract-v1.docx` is the source file used in this example. Click [here](/total/net/_sample_files/contract-v1.docx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "contract-v2.docx" >}}
+{{< tab-text >}}
+`contract-v2.docx` is the target file used in this example. Click [here](/total/net/_sample_files/contract-v2.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "comparison-compare-documents.docx" >}}  
@@ -80,7 +85,12 @@ using (Comparer comparer = new Comparer("contract-v1.docx"))
 {{< /tab >}}
 {{< tab "contract-v1.docx" >}}
 {{< tab-text >}}
-`contract-v1.docx` and `contract-v2.docx` are the sample files used in this example. Download [contract-v1.docx](/total/net/_sample_files/contract-v1.docx) and [contract-v2.docx](/total/net/_sample_files/contract-v2.docx).
+`contract-v1.docx` is the source file used in this example. Click [here](/total/net/_sample_files/contract-v1.docx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "contract-v2.docx" >}}
+{{< tab-text >}}
+`contract-v2.docx` is the target file used in this example. Click [here](/total/net/_sample_files/contract-v2.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "comparison-list-changes.txt" >}}  
@@ -132,7 +142,12 @@ using (Comparer comparer = new Comparer("contract-v1.docx"))
 {{< /tab >}}
 {{< tab "contract-v1.docx" >}}
 {{< tab-text >}}
-`contract-v1.docx` and `contract-v2.docx` are the sample files used in this example. Download [contract-v1.docx](/total/net/_sample_files/contract-v1.docx) and [contract-v2.docx](/total/net/_sample_files/contract-v2.docx).
+`contract-v1.docx` is the source file used in this example. Click [here](/total/net/_sample_files/contract-v1.docx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "contract-v2.docx" >}}
+{{< tab-text >}}
+`contract-v2.docx` is the target file used in this example. Click [here](/total/net/_sample_files/contract-v2.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "comparison-accept-reject.docx" >}}  

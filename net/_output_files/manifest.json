@@ -14,10 +14,10 @@
     "function": "AnnotationHighlight"
   },
   "annotation-extract": {
-    "type": "file",
-    "file": "annotation-extract.pdf",
-    "path": "developer-guide/annotation/AnnotationExtract/annotation-extract.pdf",
-    "preview": "Binary file (PDF, 130 KB)",
+    "type": "text",
+    "file": "annotation-extract.txt",
+    "path": "developer-guide/annotation/AnnotationExtract/annotation-extract.txt",
+    "preview": "Annotations found: 1\nAreaAnnotation on page 0: Please confirm these figures",
     "function": "AnnotationExtract"
   },
   "assembly-from-objects": {
@@ -94,7 +94,7 @@
     "type": "file",
     "file": "editor-html-to-document.docx",
     "path": "developer-guide/editor/EditorHtmlToDocument/editor-html-to-document.docx",
-    "preview": "Binary file (DOCX, 13 KB)",
+    "preview": "Binary file (DOCX, 18 KB)",
     "function": "EditorHtmlToDocument"
   },
   "editor-save-as-rtf": {
@@ -224,10 +224,10 @@
     "function": "SignatureSignWithQrCode"
   },
   "signature-search": {
-    "type": "file",
-    "file": "signature-search.pdf",
-    "path": "developer-guide/signature/SignatureSearch/signature-search.pdf",
-    "preview": "Binary file (PDF, 159 KB)",
+    "type": "text",
+    "file": "signature-search.txt",
+    "path": "developer-guide/signature/SignatureSearch/signature-search.txt",
+    "preview": "Signatures found: 1\nType: QR, text: Approved by John Smith, page: 1",
     "function": "SignatureSearch"
   },
   "viewer-render-to-html": {

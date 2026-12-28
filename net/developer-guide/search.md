@@ -29,6 +29,8 @@ The examples below open with `using Index = GroupDocs.Search.Index;`, which reso
 
 The index lives in a folder of its own, separate from the documents. `Add` reads a folder of documents into it; `Search` queries what has been indexed.
 
+The examples on this page index the `archive` folder, which holds three working documents from the engagement. Put them in a folder named `archive` next to your executable.
+
 {{< tabs "search-build-index" >}}
 {{< tab "C#" >}}
 ```csharp
@@ -61,9 +63,19 @@ for (int i = 0; i < result.DocumentCount; i++)
 }
 ```
 {{< /tab >}}
-{{< tab "documents/" >}}
+{{< tab "archive/discovery-findings.docx" >}}
 {{< tab-text >}}
-This example indexes the `archive` folder — three working documents from the engagement: [discovery-findings.docx](/total/net/_sample_files/archive/discovery-findings.docx), [steering-minutes.docx](/total/net/_sample_files/archive/steering-minutes.docx) and [phase-two-proposal.pdf](/total/net/_sample_files/archive/phase-two-proposal.pdf). Put them in a folder named `archive` next to your executable.
+`archive/discovery-findings.docx` is a sample file used in this example. Click [here](/total/net/_sample_files/archive/discovery-findings.docx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "archive/steering-minutes.docx" >}}
+{{< tab-text >}}
+`archive/steering-minutes.docx` is a sample file used in this example. Click [here](/total/net/_sample_files/archive/steering-minutes.docx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "archive/phase-two-proposal.pdf" >}}
+{{< tab-text >}}
+`archive/phase-two-proposal.pdf` is a sample file used in this example. Click [here](/total/net/_sample_files/archive/phase-two-proposal.pdf) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "search-build-index.txt" >}}  
@@ -108,9 +120,19 @@ Console.WriteLine("Documents found: " + result.DocumentCount);
 Console.WriteLine("Total occurrences: " + result.OccurrenceCount);
 ```
 {{< /tab >}}
-{{< tab "documents/" >}}
+{{< tab "archive/discovery-findings.docx" >}}
 {{< tab-text >}}
-This example indexes the `archive` folder — three working documents from the engagement: [discovery-findings.docx](/total/net/_sample_files/archive/discovery-findings.docx), [steering-minutes.docx](/total/net/_sample_files/archive/steering-minutes.docx) and [phase-two-proposal.pdf](/total/net/_sample_files/archive/phase-two-proposal.pdf). Put them in a folder named `archive` next to your executable.
+`archive/discovery-findings.docx` is a sample file used in this example. Click [here](/total/net/_sample_files/archive/discovery-findings.docx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "archive/steering-minutes.docx" >}}
+{{< tab-text >}}
+`archive/steering-minutes.docx` is a sample file used in this example. Click [here](/total/net/_sample_files/archive/steering-minutes.docx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "archive/phase-two-proposal.pdf" >}}
+{{< tab-text >}}
+`archive/phase-two-proposal.pdf` is a sample file used in this example. Click [here](/total/net/_sample_files/archive/phase-two-proposal.pdf) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "search-fuzzy.txt" >}}  
@@ -152,9 +174,19 @@ for (int i = 0; i < result.DocumentCount; i++)
 }
 ```
 {{< /tab >}}
-{{< tab "documents/" >}}
+{{< tab "archive/discovery-findings.docx" >}}
 {{< tab-text >}}
-This example indexes the `archive` folder — three working documents from the engagement: [discovery-findings.docx](/total/net/_sample_files/archive/discovery-findings.docx), [steering-minutes.docx](/total/net/_sample_files/archive/steering-minutes.docx) and [phase-two-proposal.pdf](/total/net/_sample_files/archive/phase-two-proposal.pdf). Put them in a folder named `archive` next to your executable.
+`archive/discovery-findings.docx` is a sample file used in this example. Click [here](/total/net/_sample_files/archive/discovery-findings.docx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "archive/steering-minutes.docx" >}}
+{{< tab-text >}}
+`archive/steering-minutes.docx` is a sample file used in this example. Click [here](/total/net/_sample_files/archive/steering-minutes.docx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "archive/phase-two-proposal.pdf" >}}
+{{< tab-text >}}
+`archive/phase-two-proposal.pdf` is a sample file used in this example. Click [here](/total/net/_sample_files/archive/phase-two-proposal.pdf) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "search-boolean.txt" >}}  

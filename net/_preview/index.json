@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "urlPrefix": "/total/net/_preview",
+  "settings": {
+    "maxPages": 10,
+    "scale": 1.5,
+    "maxWidth": 1600,
+    "jpg": "over 250 KB, quality 85",
+    "evaluation": false,
+    "viewer": "26.9.0.0",
+    "layout": 3
+  },
+  "html": true,
+  "zips": true,
+  "files": {
+    "_output_files/developer-guide/assembly/AssemblyFromObjects/assembly-from-objects.docx": {
+      "id": "8f02fbc88b5994e4.docx",
+      "pages": 1,
+      "total": 1,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/comparison/ComparisonAcceptReject/comparison-accept-reject.docx": {
+      "id": "2cc54a8264fc776e.docx",
+      "pages": 4,
+      "total": 4,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/comparison/ComparisonCompareDocuments/comparison-compare-documents.docx": {
+      "id": "143a2f38cac55991.docx",
+      "pages": 4,
+      "total": 4,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/conversion/ConversionPdfToWord/conversion-pdf-to-word.docx": {
+      "id": "d85714a112ed120d.docx",
+      "pages": 2,
+      "total": 2,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/editor/EditorDocumentToHtml/editor-document-to-html.html": {
+      "id": "8336eb63ee11737f.html",
+      "pages": 1,
+      "total": 1,
+      "first": "page-1.html",
+      "width": 816,
+      "height": 1056
+    },
+    "_output_files/developer-guide/editor/EditorHtmlToDocument/editor-html-to-document.docx": {
+      "id": "cccf416adfcba724.docx",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/editor/EditorSaveAsRtf/editor-save-as-rtf.rtf": {
+      "id": "c69ca0fe9aa03a7f.rtf",
+      "pages": 2,
+      "total": 2,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/merger/MergerJoinDocuments/merger-join-documents.docx": {
+      "id": "26cff4936aff13f3.docx",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/metadata/MetadataSanitize/metadata-sanitize.docx": {
+      "id": "47c3abd64a2d26f6.docx",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/redaction/RedactionExactPhrase/redaction-exact-phrase.docx": {
+      "id": "dc7e7f0d98f1c6f0.docx",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/redaction/RedactionMetadata/redaction-metadata.docx": {
+      "id": "6edcb604eca72946.docx",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/redaction/RedactionRegex/redaction-regex.docx": {
+      "id": "aad0535eac5b3436.docx",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/viewer/ViewerRenderToHtml/viewer-render-to-html.zip": {
+      "id": "ae0374c55302ece1.html",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.html",
+      "width": 816,
+      "height": 1056
+    },
+    "_output_files/developer-guide/viewer/ViewerRenderToPng/viewer-render-to-png.zip": {
+      "id": "9b726be7b56e1788.png",
+      "pages": 2,
+      "total": 2,
+      "first": "page-1.png",
+      "width": 816,
+      "height": 1056
+    },
+    "_output_files/developer-guide/watermark/WatermarkAddText/watermark-add-text.docx": {
+      "id": "888d0eef8e6621d6.docx",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_output_files/developer-guide/watermark/WatermarkSpreadsheet/watermark-spreadsheet.xlsx": {
+      "id": "13f6d0ed2c91061d.xlsx",
+      "pages": 2,
+      "total": 2,
+      "first": "page-1.png",
+      "width": 816,
+      "height": 1056
+    },
+    "_sample_files/archive/discovery-findings.docx": {
+      "id": "247456b90bc7d0b8.docx",
+      "pages": 1,
+      "total": 1,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_sample_files/archive/steering-minutes.docx": {
+      "id": "10e827d2d80f8b9e.docx",
+      "pages": 1,
+      "total": 1,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_sample_files/contract-v1.docx": {
+      "id": "778a761244167cae.docx",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_sample_files/contract-v2.docx": {
+      "id": "610ae23eab2a0c59.docx",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_sample_files/contract.docx": {
+      "id": "778a761244167cae.docx",
+      "pages": 3,
+      "total": 3,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_sample_files/getting-started/running-in-docker/basic-example.zip": {
+      "id": "6106707686fdea5e.html",
+      "pages": 1,
+      "total": 1,
+      "first": "page-1.html",
+      "width": 640,
+      "height": 204,
+      "files": 6
+    },
+    "_sample_files/getting-started/running-in-docker/business-plan.docx": {
+      "id": "bccb7c1979b62064.docx",
+      "pages": 10,
+      "total": 18,
+      "first": "page-1.jpg",
+      "width": 612,
+      "height": 792
+    },
+    "_sample_files/invoice-template.docx": {
+      "id": "a18b6e9af4a263c1.docx",
+      "pages": 1,
+      "total": 1,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    },
+    "_sample_files/rate-card.xlsx": {
+      "id": "762e90281126f143.xlsx",
+      "pages": 2,
+      "total": 2,
+      "first": "page-1.png",
+      "width": 816,
+      "height": 1056
+    },
+    "_sample_files/statement-of-work.docx": {
+      "id": "aa2e798c51afbf66.docx",
+      "pages": 1,
+      "total": 1,
+      "first": "page-1.png",
+      "width": 612,
+      "height": 792
+    }
+  }
+}

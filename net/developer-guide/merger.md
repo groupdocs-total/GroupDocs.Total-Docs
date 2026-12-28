@@ -44,7 +44,12 @@ using (Merger merger = new Merger("contract.docx"))
 {{< /tab >}}
 {{< tab "contract.docx" >}}
 {{< tab-text >}}
-`contract.docx` and `statement-of-work.docx` are the sample files used in this example. Download [contract.docx](/total/net/_sample_files/contract.docx) and [statement-of-work.docx](/total/net/_sample_files/statement-of-work.docx).
+`contract.docx` is a sample file used in this example. Click [here](/total/net/_sample_files/contract.docx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "statement-of-work.docx" >}}
+{{< tab-text >}}
+`statement-of-work.docx` is a sample file used in this example. Click [here](/total/net/_sample_files/statement-of-work.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "merger-join-documents.docx" >}}  

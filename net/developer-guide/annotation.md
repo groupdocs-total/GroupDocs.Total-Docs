@@ -150,11 +150,12 @@ using (Annotator annotator = new Annotator("annotation-extract.pdf"))
 `contract.pdf` is the sample file used in this example. Click [here](/total/net/_sample_files/contract.pdf) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "annotation-extract.pdf" >}}  
+{{< tab "annotation-extract.txt" >}}  
 ```text
-Binary file (PDF, 130 KB)
+Annotations found: 1
+AreaAnnotation on page 0: Please confirm these figures
 ```
-[Download full output](/total/net/_output_files/developer-guide/annotation/AnnotationExtract/annotation-extract.pdf)
+[Download full output](/total/net/_output_files/developer-guide/annotation/AnnotationExtract/annotation-extract.txt)
 {{< /tab >}}
 {{< /tabs >}}
 

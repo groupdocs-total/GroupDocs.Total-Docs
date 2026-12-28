@@ -136,11 +136,12 @@ using (Signature signature = new Signature("signature-search.pdf"))
 `contract.pdf` is the sample file used in this example. Click [here](/total/net/_sample_files/contract.pdf) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "signature-search.pdf" >}}  
+{{< tab "signature-search.txt" >}}  
 ```text
-Binary file (PDF, 159 KB)
+Signatures found: 1
+Type: QR, text: Approved by John Smith, page: 1
 ```
-[Download full output](/total/net/_output_files/developer-guide/signature/SignatureSearch/signature-search.pdf)
+[Download full output](/total/net/_output_files/developer-guide/signature/SignatureSearch/signature-search.txt)
 {{< /tab >}}
 {{< /tabs >}}
 

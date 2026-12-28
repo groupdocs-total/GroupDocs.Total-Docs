@@ -56,17 +56,7 @@ using (Editor editor = new Editor("contract.docx"))
 {{< /tab >}}
 {{< tab "editor-document-to-html.html" >}}  
 ```text
-<HTML><HEAD><META charset="utf-8" /><TITLE>Consulting Services Agreement - Aldergrove Manufacturing</TITLE><META name="author" content="Dana Whitfield" /><STYLE type="text/css">@page Section1 { 
-	margin: 72pt; 
-	size: 612pt 792pt; 
-}
-a { 
-	text-decoration: none; 
-}
-.Default_Paragraph_Font, .BuiltIn-style, .Character-style { 
-	-aw-style-name: defaultparagraphfont; 
-	-gd-style-name: 'Default Paragraph Font'; 
-[TRUNCATED]
+HTML file (22 KB)
 ```
 [Download full output](/total/net/_output_files/developer-guide/editor/EditorDocumentToHtml/editor-document-to-html.html)
 {{< /tab >}}
@@ -75,6 +65,8 @@ a {
 ## Stage 3: save edited HTML back to Word
 
 `EditableDocument.FromMarkup` takes the HTML your editor returned. `Save` writes it back in whatever format the save options name.
+
+The example edits the HTML from `GetEmbeddedHtml`, which contains the images and styles of the document. `GetContent` works too, if you pass `AllResources` of the original document as the second argument of `FromMarkup`. The markup from `GetBodyContent` has no styles, so a document saved from it loses its formatting.
 
 {{< tabs "editor-html-to-document" >}}
 {{< tab "C#" >}}
@@ -89,7 +81,7 @@ using (Editor editor = new Editor("contract.docx"))
     using (EditableDocument original = editor.Edit(new WordProcessingEditOptions()))
     {
         // Stand in for the user's edit in a web editor
-        string editedHtml = original.GetBodyContent()
+        string editedHtml = original.GetEmbeddedHtml()
             .Replace("Consulting Services Agreement", "Consulting Services Agreement (revised)");
 
         using (EditableDocument edited = EditableDocument.FromMarkup(editedHtml, null))
@@ -110,7 +102,7 @@ Console.WriteLine("Saved editor-html-to-document.docx");
 {{< /tab >}}
 {{< tab "editor-html-to-document.docx" >}}  
 ```text
-Binary file (DOCX, 13 KB)
+Binary file (DOCX, 18 KB)
 ```
 [Download full output](/total/net/_output_files/developer-guide/editor/EditorHtmlToDocument/editor-html-to-document.docx)
 {{< /tab >}}
