@@ -148,7 +148,7 @@ Size: 130412 bytes
 
 ## Learn more
 
-Beyond the basics, GroupDocs.Conversion loads sources from streams, URLs and cloud storage, converts to and from spreadsheets, presentations, images, ebooks and CAD drawings, applies watermarks during conversion, and offers a fluent API for chained operations.
+Beyond the basics, GroupDocs.Conversion loads sources from streams, URLs and cloud storage, converts to and from spreadsheets, presentations, images, ebooks and CAD drawings, applies watermarks during conversion, and offers a [fluent API](https://docs.groupdocs.com/conversion/net/fluent-syntax/) for chained operations.
 
 * [GroupDocs.Conversion for .NET documentation](https://docs.groupdocs.com/conversion/net/) — the full product guide
 * [Supported file formats](https://docs.groupdocs.com/conversion/net/supported-document-formats/)

@@ -127,7 +127,7 @@ Size: 130412 bytes
 
 ## Learn more
 
-GroupDocs.Merger also splits one document into several, removes, moves, swaps and rotates pages, changes page orientation, adds, updates and removes document passwords, generates page previews, and offers a fluent API for chaining operations.
+GroupDocs.Merger also splits one document into several, removes, moves, swaps and rotates pages, changes page orientation, adds, updates and removes document passwords, generates page previews, and offers a [fluent API](https://docs.groupdocs.com/merger/net/fluent-syntax/) for chaining operations.
 
 * [GroupDocs.Merger for .NET documentation](https://docs.groupdocs.com/merger/net/) — the full product guide
 * [Supported file formats](https://docs.groupdocs.com/merger/net/supported-document-formats/)

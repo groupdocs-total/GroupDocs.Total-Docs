@@ -200,8 +200,8 @@ You can also use GroupDocs.Total with .NET Framework 2.0 (Visual Studio 2005-200
 
 You can use the following tools to install the [GroupDocs.Total](https://www.nuget.org/packages/GroupDocs.Total) NuGet package: 
 
- * [NuGet Package Manager](#use-the-nuget-package-manager-in-visual-studio)
- * [Package Manager Console](#use-the-package-manager-console-in-visual-studio)
+ * [NuGet Package Manager](#use-the-nuget-package-manager)
+ * [Package Manager Console](#use-the-package-manager-console)
  * [.NET CLI](#use-the-net-cli)
 
 ### Use the NuGet Package Manager
@@ -218,7 +218,7 @@ Open your project or solution in Visual Studio and follow the steps below to ins
 
 ### Use the Package Manager Console
 
-The [Package Manager Console](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-powershell) uses PowerShell commands to install, update, and remove NuGet packages. Open your project in Visual Studio and click **Tools** -> **NuGet Package Manager** -> **Package Manager Console** to open the console window. Run the the following command to install the latest version of the **GroupDocs.Total** library:
+The [Package Manager Console](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-powershell) uses PowerShell commands to install, update, and remove NuGet packages. Open your project in Visual Studio and click **Tools** -> **NuGet Package Manager** -> **Package Manager Console** to open the console window. Run the following command to install the latest version of the **GroupDocs.Total** library:
 
 {{< tabs "example1">}}
 {{< tab ".NET application" >}}

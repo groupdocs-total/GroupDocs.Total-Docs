@@ -130,7 +130,7 @@ Binary file (XLSX, 12 KB)
 
 ## Learn more
 
-GroupDocs.Watermark also searches for existing watermarks and removes or replaces them, adds watermarks to specific pages or sections, works with the images and attachments inside a document, and applies format-specific watermarks such as PDF annotations and Word shapes.
+GroupDocs.Watermark also searches for existing watermarks and [removes](https://docs.groupdocs.com/watermark/net/removing-found-watermarks/) or replaces them, adds watermarks to specific pages or sections, works with the images and attachments inside a document, and applies format-specific watermarks such as PDF annotations and Word shapes.
 
 * [GroupDocs.Watermark for .NET documentation](https://docs.groupdocs.com/watermark/net/) — the full product guide
 * [Supported file formats](https://docs.groupdocs.com/watermark/net/supported-document-formats/)
