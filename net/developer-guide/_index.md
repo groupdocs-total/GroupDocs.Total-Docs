@@ -45,3 +45,4 @@ HTML rather than a single call.
 1. Install the package as described in [Installation]({{< ref "/total/net/getting-started/installation.md" >}}).
 2. Set a license as described in [Licensing and evaluation]({{< ref "/total/net/getting-started/licensing-and-subscription.md" >}}). Without one, the APIs run in evaluation mode and add trial watermarks to output.
 3. Every example on these pages uses a sample file you can download from the tab beside the code.
+4. If you use two products in one C# file, the compiler may report the error `CS0104`, because the products share type names such as `Font` and `LoadOptions`. To fix it, see [Combine products in one C# file]({{< ref "/total/net/developer-guide/combine-products.md" >}}).

@@ -287,5 +287,12 @@
     "path": "developer-guide/watermark/WatermarkSpreadsheet/watermark-spreadsheet.xlsx",
     "preview": "Binary file (XLSX, 12 KB)",
     "function": "WatermarkSpreadsheet"
+  },
+  "convert-and-watermark": {
+    "type": "file",
+    "file": "convert-and-watermark.pdf",
+    "path": "developer-guide/combine-products/ConvertAndWatermark/convert-and-watermark.pdf",
+    "preview": "Binary file (PDF, 211 KB)",
+    "function": "ConvertAndWatermark"
   }
 }

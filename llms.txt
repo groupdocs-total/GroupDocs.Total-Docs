@@ -13,6 +13,7 @@ Start here for .NET:
 - net/getting-started/installation.md
 - net/getting-started/supported-document-formats.md
 - net/getting-started/running-in-docker.md
+- net/developer-guide/combine-products.md
 
 Java package: com.groupdocs:groupdocs-total
 Maven repositories: https://releases.groupdocs.com/java/repo/ and, for the dependency aspose-ocr, https://releases.aspose.com/java/repo/

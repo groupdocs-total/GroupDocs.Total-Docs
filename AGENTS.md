@@ -23,6 +23,7 @@ Prerequisites named in `CLAUDE.md`: `hugo-extended`, `postcss`, `postcss-cli`, `
 
 - NuGet, version 26.12.0: `GroupDocs.Total` (https://www.nuget.org/packages/GroupDocs.Total/) for .NET 6 and later, `GroupDocs.Total.NETFramework` (https://www.nuget.org/packages/GroupDocs.Total.NETFramework/) for .NET Framework 4.6.2 and later
 - Both hold one assembly with all 14 products. Code uses the namespaces of the products (`GroupDocs.Conversion`, `GroupDocs.Viewer`, ...).
+- Products share type names (`Font`, `LoadOptions`, `License`, ...). A C# file that imports two products may need a `using` alias or the full type name, see `net/developer-guide/combine-products.md`
 - On Linux, some products need `libgdiplus` and fonts, see `net/getting-started/running-in-docker.md`
 
 ## Java package
@@ -51,6 +52,7 @@ Prerequisites named in `CLAUDE.md`: `hugo-extended`, `postcss`, `postcss-cli`, `
 - `net/getting-started/system-requirements.md`
 - `net/getting-started/supported-document-formats.md`
 - `net/getting-started/running-in-docker.md`
+- `net/developer-guide/combine-products.md` - two products in one C# file, compiler error CS0104
 - `java/_index.md` - Java section home
 - `java/getting-started/installation.md`
 - `java/getting-started/supported-document-formats.md`
