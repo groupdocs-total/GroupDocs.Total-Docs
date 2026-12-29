@@ -29,7 +29,7 @@ Prerequisites named in `CLAUDE.md`: `hugo-extended`, `postcss`, `postcss-cli`, `
 
 - groupId: `com.groupdocs`
 - artifactId: `groupdocs-total`
-- Repository: https://releases.groupdocs.com/java/repo/
+- Repositories: https://releases.groupdocs.com/java/repo/ and, for the dependency `aspose-ocr` (since 26.10), https://releases.aspose.com/java/repo/
 - Examples pin seen in the Java examples repo: 26.12
 - Latest suite version: 26.12
 

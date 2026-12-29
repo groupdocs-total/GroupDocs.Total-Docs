@@ -15,7 +15,7 @@ Start here for .NET:
 - net/getting-started/running-in-docker.md
 
 Java package: com.groupdocs:groupdocs-total
-Maven repository: https://releases.groupdocs.com/java/repo/
+Maven repositories: https://releases.groupdocs.com/java/repo/ and, for the dependency aspose-ocr, https://releases.aspose.com/java/repo/
 Java docs: https://docs.groupdocs.com/total/java/
 
 Start here for Java:

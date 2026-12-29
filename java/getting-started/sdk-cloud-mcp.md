@@ -17,7 +17,7 @@ Use this page to pick a line. They are not interchangeable, and this Java docume
 Choose the on-premise Java SDK when your application calls the library on the JVM.
 
 - Package: `com.groupdocs:groupdocs-total`
-- Repository: https://releases.groupdocs.com/java/repo/
+- Repositories: https://releases.groupdocs.com/java/repo/ and, for the dependency `aspose-ocr`, https://releases.aspose.com/java/repo/
 - Install: [Installation]({{< ref "total/java/getting-started/installation.md" >}})
 - Examples: https://github.com/groupdocs-total/GroupDocs.Total-for-Java
 

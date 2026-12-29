@@ -4,7 +4,7 @@ url: total/java/installation
 title: Install GroupDocs.Total for Java
 linkTitle: Installation
 weight: 4
-keywords: installation, maven, java
+keywords: installation, maven, gradle, java
 description: "This topic describes how to install GroupDocs.Total for Java."
 productName: GroupDocs.Total for Java
 hideChildren: False
@@ -29,7 +29,7 @@ All GroupDocs packages are hosted at [GroupDocs Artifact Repository](https://re
 
 ### Add GroupDocs Artifact Repository
 
-Add GroupDocs Artifact Repository to your `pom.xml` file:
+Add GroupDocs Artifact Repository to your `pom.xml` file. Starting with version 26.10, add the Aspose repository too: it hosts `aspose-ocr`, a library that GroupDocs.Total for Java depends on.
 
 {{< tabs "pom-repository">}}
 {{< tab "pom.xml" >}}
@@ -39,6 +39,11 @@ Add GroupDocs Artifact Repository to your `pom.xml` file:
         <id>GroupDocs Artifact Repository</id>
         <name>GroupDocs Artifact Repository</name>
         <url>https://releases.groupdocs.com/java/repo/</url>
+    </repository>
+    <repository>
+        <id>AsposeJavaAPI</id>
+        <name>Aspose Java API</name>
+        <url>https://releases.aspose.com/java/repo/</url>
     </repository>
 </repositories>
 ```
@@ -59,6 +64,26 @@ Define GroupDocs.Total for Java API dependency in your `pom.xml`:
         <version>26.12</version> 
     </dependency>
 </dependencies>
+```
+{{< /tab >}}
+{{< /tabs >}}
+
+## Install using Gradle
+
+Add the same two repositories, Maven Central and the dependency to your `build.gradle` file:
+
+{{< tabs "gradle-app">}}
+{{< tab "build.gradle" >}}
+```groovy
+repositories {
+    mavenCentral()
+    maven { url = 'https://releases.groupdocs.com/java/repo/' }
+    maven { url = 'https://releases.aspose.com/java/repo/' }
+}
+
+dependencies {
+    implementation 'com.groupdocs:groupdocs-total:26.12'
+}
 ```
 {{< /tab >}}
 {{< /tabs >}}
