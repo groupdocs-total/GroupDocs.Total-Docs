@@ -29,7 +29,7 @@ There are three modes. The server takes the first one that is configured:
 
 Without a license:
 
-* **Each bundled engine applies its own evaluation limits**: output files can carry evaluation watermarks or notices, some engines process only the first pages, and some cap how many documents one process may open (between 1 and 15, depending on the engine).
+* **Each bundled engine applies its own evaluation limits**: output files can carry evaluation watermarks or notices, some engines process only the first pages, and some cap how many documents one server process may open: Conversion 10, Metadata 15, Redaction 25. Restarting the server resets the count.
 * Responses of the tools that write files start with an `[Evaluation mode]` line, so an agent can tell you.
 * A pipeline compounds the limits: a document that passes through a converter, a redactor and a watermarker in evaluation mode can carry a notice from each.
 * The engines' own evaluation terms: [licensing and evaluation]({{< ref "total/net/getting-started/licensing-and-subscription.md" >}}).
@@ -73,8 +73,8 @@ Ask your agent *"is the Total server licensed?"*. The [`get_license_status`]({{<
 {
   "mode": "evaluation",
   "licensed": false,
-  "server": { "name": "GroupDocs.Total.Mcp", "version": "26.12.1" },
-  "engine": { "name": "GroupDocs.Total", "version": "26.6" },
+  "server": { "name": "GroupDocs.Total.Mcp", "version": "26.12.3" },
+  "engine": { "name": "GroupDocs.Total", "version": "26.12" },
   "note": "No license configured — output may carry evaluation limitations. ..."
 }
 ```

@@ -81,7 +81,7 @@ A QR code is **data, not proof**: anyone can put one on a page. For tamper evide
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| `No text could be extracted from this document.` | a scan without a text layer | there is no OCR; type the values into the prompt instead |
+| the extracted text is empty | a scanned PDF without a text layer | convert it to `tiff` with [`conversion_convert`]({{< ref "total/mcp/tools-reference/conversion-convert.md" >}}) and read that file: text in pictures is read with OCR |
 | `Digital signature requires a certificate file.` | `type: digital` without `certificate` | put the `.pfx` in the documents folder and name it |
 | the QR code covers the logo | default position | render the page and decide; for exact placement use the library |
 
@@ -94,7 +94,7 @@ A QR code is **data, not proof**: anyone can put one on a page. For tamper evide
 ## Honest limits
 
 * **Evaluation mode:** each bundled engine applies its own limits, and a pipeline collects them — a converted, redacted and watermarked file can carry a notice from each step. [Licensing]({{< ref "total/mcp/getting-started/licensing.md" >}}).
-* **No OCR:** scans without a text layer have no text for the parser or the redactor to find.
+* **Scanned PDFs** without a text layer have no text for the parser or the redactor to find. The parser reads pictures with OCR: convert the scan to `tiff` with [`conversion_convert`]({{< ref "total/mcp/tools-reference/conversion-convert.md" >}}) first.
 * **Docker only:** there is no `dnx` channel for Total ([why]({{< ref "total/net/mcp/_index.md" >}})).
 
 ## Related

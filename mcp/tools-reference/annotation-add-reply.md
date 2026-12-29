@@ -7,7 +7,7 @@ description: "The annotation_add_reply tool of the GroupDocs.Total MCP server: a
 keywords: annotation_add_reply MCP tool, GroupDocs.Total MCP, reply to PDF comment AI agent, annotation thread MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

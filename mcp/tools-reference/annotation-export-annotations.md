@@ -7,7 +7,7 @@ description: "The annotation_export_annotations tool of the GroupDocs.Total MCP 
 keywords: annotation_export_annotations MCP tool, GroupDocs.Total MCP, export PDF annotations XML, archive review comments MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

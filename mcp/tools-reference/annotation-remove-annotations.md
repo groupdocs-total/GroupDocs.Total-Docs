@@ -7,7 +7,7 @@ description: "The annotation_remove_annotations tool of the GroupDocs.Total MCP 
 keywords: annotation_remove_annotations MCP tool, GroupDocs.Total MCP, remove PDF annotations AI agent, delete comments MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

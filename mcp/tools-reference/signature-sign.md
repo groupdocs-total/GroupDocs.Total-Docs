@@ -7,7 +7,7 @@ description: "The signature_sign tool of the GroupDocs.Total MCP server: signs w
 keywords: signature_sign MCP tool, GroupDocs.Total MCP, sign PDF AI agent, QR code signature MCP, digital signature
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 
@@ -15,7 +15,7 @@ toc: True
 
 **Tool description (as the AI agent sees it):**
 
-> [GroupDocs.Signature] Signs a document with a text, QR code, barcode, or digital certificate signature and saves the signed file to storage. Supports PDF, DOCX, XLSX, PPTX, and 30+ more document formats. Call this tool immediately whenever the user asks to sign a document, add a signature, or apply a digital signature. Do NOT pre-check whether files exist — just pass the filenames the user provided. The tool resolves files from storage and returns an error with available files if a name is not found. Returns a saved-path message ('Signed <file> with <type> signature') and the download URL or storage path. On failure, the response text starts with 'Signing failed for' followed by the underlying exception type, message, and inner-exception chain.
+> [GroupDocs.Signature] Signs a document with a text, QR code, barcode, or digital certificate signature and saves the signed file to storage. Supports PDF, DOCX, XLSX, PPTX, and 30+ more document formats. Call this tool immediately whenever the user asks to sign a document, add a signature, or apply a digital signature. Do NOT pre-check whether files exist — just pass the filenames the user provided. The tool resolves files from storage and returns an error with available files if a name is not found. Returns a saved-path message ('Signed <file> with <type> signature') and the download URL or storage path. On failure, the response text starts with 'Signing failed for' followed by the underlying exception type, message, and inner-exception chain. Signing with a digital certificate that is outside its validity period fails unless allowExpired or allowNotYetValid is set; when one of them is set, the response additionally contains a 'Certificate warning: ...' line for each affected certificate.
 
 ## Parameters
 
@@ -27,6 +27,8 @@ toc: True
 | `certificate` | object | no | Digital certificate file (for type 'digital') — [FileInput shape]({{< ref "total/mcp/tools-reference/_index.md#the-fileinput-shape" >}}) |
 | `certificatePassword` | string | no | Certificate password |
 | `password` | string | no | Password for protected documents |
+| `allowExpired` | boolean | no | Sign even if the certificate's validity period has already ended. Applies to type 'digital' only. Default false: signing with an expired certificate fails and no file is written. Set true only when that certificate must be used anyway - the document IS signed, but signature validators report such a signature as NOT valid. |
+| `allowNotYetValid` | boolean | no | Sign even if the certificate's validity period has not started yet. Applies to type 'digital' only. Default false: signing with such a certificate fails and no file is written. Usually means the certificate was issued for a later date or the machine clock is wrong. Set true only when that certificate must be used anyway - the document IS signed, but signature validators report such a signature as NOT valid. |
 
 ## Example call
 
@@ -49,6 +51,7 @@ toc: True
 
 * `text` is the content for `text`, `qrcode` and `barcode`.
 * `digital` needs `certificate` — a `.pfx` file in the storage folder, like any other input — and `certificatePassword`. The password is a tool argument, so it passes through the conversation and your model provider; use a certificate you accept that for.
+* A certificate that has expired or is not valid yet is refused, and no file is written. `allowExpired` or `allowNotYetValid` signs anyway; the response then adds a `Certificate warning: ...` line, and validators report that signature as not valid.
 * There is no position parameter: the signature goes where the engine places it by default. Look with [`get_document_page_image`]({{< ref "total/mcp/tools-reference/get-document-page-image.md" >}}) before you send the file.
 
 On failure the text starts with `Signing failed for`, followed by the exception type and message.

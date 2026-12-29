@@ -7,7 +7,7 @@ description: "The metadata_read_metadata tool of the GroupDocs.Total MCP server:
 keywords: metadata_read_metadata MCP tool, GroupDocs.Total MCP, read document metadata AI agent, document properties MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

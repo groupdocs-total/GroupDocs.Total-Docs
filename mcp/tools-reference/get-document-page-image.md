@@ -7,7 +7,7 @@ description: "The get_document_page_image tool of the GroupDocs.Total MCP server
 keywords: get_document_page_image MCP tool, GroupDocs.Total MCP, render document page AI agent, PDF page preview MCP, document page to PNG
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

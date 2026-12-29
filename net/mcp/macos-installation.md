@@ -21,7 +21,7 @@ docker run --rm -i -v $(pwd)/documents:/data \
 Then register it in your AI client — [Register in AI clients]({{< ref "total/net/mcp/install-in-ai-clients.md" >}}) has the exact block per client — and restart the client.
 
 {{< alert style="info" >}}
-**Docker is the only channel for this product.** The packed .NET tool, with every bundled engine, is about 393 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it.
+**Docker is the only channel for this product.** The packed .NET tool, with every bundled engine, is about 524 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it.
 {{< /alert >}}
 
 ## Prerequisites
@@ -39,6 +39,6 @@ Ask your agent *"list your GroupDocs Total tools and the license status"*. A scr
 
 * **Docker daemon not reachable** — Docker Desktop must be running (menu-bar whale icon).
 * **File sharing** — Docker Desktop only mounts paths it is allowed to share (Settings → Resources → File sharing); a folder outside those paths mounts empty.
-* **First pull is slow** — about 515 MiB to download for 26.12.0 (517 MiB amd64, 513 MiB arm64); `docker pull` it once before your client first needs it.
+* **First pull is slow** — about 645 MiB to download for 26.12.3 (648 MiB amd64, 644 MiB arm64); `docker pull` it once before your client first needs it.
 
 Installing on a different OS? [Windows]({{< ref "total/net/mcp/windows-installation.md" >}}) · [Linux]({{< ref "total/net/mcp/linux-installation.md" >}})

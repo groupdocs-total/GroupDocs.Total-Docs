@@ -7,7 +7,7 @@ description: "The markdown_compose_from_markdown tool of the GroupDocs.Total MCP
 keywords: markdown_compose_from_markdown MCP tool, GroupDocs.Total MCP, Markdown to Word AI agent, Markdown to PDF MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

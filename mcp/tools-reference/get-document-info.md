@@ -7,7 +7,7 @@ description: "The get_document_info tool of the GroupDocs.Total MCP server: retu
 keywords: get_document_info MCP tool, GroupDocs.Total MCP, document info MCP, page count AI agent, file type check
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

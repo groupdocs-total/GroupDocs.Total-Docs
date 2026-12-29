@@ -7,7 +7,7 @@ description: "The comparison_compare tool of the GroupDocs.Total MCP server: com
 keywords: comparison_compare MCP tool, GroupDocs.Total MCP, compare documents AI agent, document diff MCP, redline Word PDF
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

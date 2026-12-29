@@ -9,7 +9,7 @@ productName: GroupDocs.Total MCP Server for .NET
 toc: True
 ---
 
-The GroupDocs.Total MCP server runs **anywhere Docker runs**. There is no NuGet channel for this product. The packed .NET tool, with every bundled engine, is about 393 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it.
+The GroupDocs.Total MCP server runs **anywhere Docker runs**. There is no NuGet channel for this product. The packed .NET tool, with every bundled engine, is about 524 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it.
 
 | | Docker channel (the only channel) |
 |---|---|
@@ -17,9 +17,9 @@ The GroupDocs.Total MCP server runs **anywhere Docker runs**. There is no NuGet 
 | .NET SDK | **not required** — the runtime is inside the image |
 | Native dependencies | bundled in the image (libgdiplus, fontconfig, Microsoft core fonts) |
 | Architectures | linux/amd64 + linux/arm64 (Apple Silicon native) |
-| Image | about 515 MiB to download for 26.12.0 (517 MiB amd64, 513 MiB arm64) |
+| Image | about 645 MiB to download for 26.12.3 (648 MiB amd64, 644 MiB arm64) |
 | Memory | one process hosts every bundled engine; plan memory for the largest document you process, as you would for the library |
-| Network | pull from ghcr.io at install only — none at runtime (metered licensing reports usage) |
+| Network | pull from ghcr.io at install only — none needed at runtime (metered licensing reports usage) |
 | Linux | the container user must be able to write the documents folder — `--user "$(id -u):$(id -g)"` |
 
 Pull the image deliberately (`docker pull ghcr.io/groupdocs-total/total-net-mcp:latest`) rather than letting a client hit it on the first tool call and time out.

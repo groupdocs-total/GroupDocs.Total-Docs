@@ -7,7 +7,7 @@ description: "The watermark_add_watermark tool of the GroupDocs.Total MCP server
 keywords: watermark_add_watermark MCP tool, GroupDocs.Total MCP, add watermark AI agent, watermark PDF MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

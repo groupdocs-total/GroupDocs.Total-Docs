@@ -22,7 +22,7 @@ Run the GroupDocs.Total MCP server with Docker, register it in your AI client, a
 docker pull ghcr.io/groupdocs-total/total-net-mcp:latest
 ```
 
-About 515 MiB. Pulling it once now means your client does not time out waiting for it on the first call.
+About 645 MiB. Pulling it once now means your client does not time out waiting for it on the first call.
 
 ## 2. Register it in your AI client
 

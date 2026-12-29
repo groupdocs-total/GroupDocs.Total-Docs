@@ -14,14 +14,14 @@ toc: True
 Everything needed to **install and run** the GroupDocs.Total MCP server on the .NET platform. What the server *does* — its tools, use cases, and licensing model — is platform-independent and lives in the [MCP server section]({{< ref "total/mcp/_index.md" >}}).
 
 {{< alert style="info" >}}
-**This product ships via Docker only.** The packed .NET tool, with every bundled engine, is about 393 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it.
+**This product ships via Docker only.** The packed .NET tool, with every bundled engine, is about 524 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it.
 {{< /alert >}}
 
 | The .NET build at a glance | |
 |---|---|
 | Container image | `ghcr.io/groupdocs-total/total-net-mcp` ([GHCR](https://github.com/orgs/groupdocs-total/packages/container/package/total-net-mcp)) |
 | One-command run | `docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-total/total-net-mcp:latest` |
-| Current version | **26.12.1** (tagged `:latest` and `:26.12.1`) |
+| Current version | **26.12.3** (tagged `:latest` and `:26.12.3`) |
 | Prerequisites | Docker. No .NET SDK — the runtime and every native library are inside the image |
 | Architectures | linux/amd64 + linux/arm64 (Apple Silicon native) |
 | Tools | thirty-nine, from the GroupDocs products the image bundles — [tools reference]({{< ref "total/mcp/tools-reference/_index.md" >}}) |

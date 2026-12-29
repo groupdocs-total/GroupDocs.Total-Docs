@@ -1,6 +1,6 @@
 {
-  "serverVersion": "26.12.1",
-  "capturedFrom": "local build (docker-first product, no NuGet package)",
+  "serverVersion": "26.12.3",
+  "capturedFrom": "published image ghcr.io/groupdocs-total/total-net-mcp:26.12.3",
   "tools": [
     {
       "name": "get_document_info",
@@ -1778,7 +1778,7 @@
     },
     {
       "name": "signature_sign",
-      "description": "[GroupDocs.Signature] Signs a document with a text, QR code, barcode, or digital certificate signature and saves the signed file to storage. Supports PDF, DOCX, XLSX, PPTX, and 30+ more document formats. Call this tool immediately whenever the user asks to sign a document, add a signature, or apply a digital signature. Do NOT pre-check whether files exist — just pass the filenames the user provided. The tool resolves files from storage and returns an error with available files if a name is not found. Returns a saved-path message ('Signed <file> with <type> signature') and the download URL or storage path. On failure, the response text starts with 'Signing failed for' followed by the underlying exception type, message, and inner-exception chain.",
+      "description": "[GroupDocs.Signature] Signs a document with a text, QR code, barcode, or digital certificate signature and saves the signed file to storage. Supports PDF, DOCX, XLSX, PPTX, and 30+ more document formats. Call this tool immediately whenever the user asks to sign a document, add a signature, or apply a digital signature. Do NOT pre-check whether files exist — just pass the filenames the user provided. The tool resolves files from storage and returns an error with available files if a name is not found. Returns a saved-path message ('Signed <file> with <type> signature') and the download URL or storage path. On failure, the response text starts with 'Signing failed for' followed by the underlying exception type, message, and inner-exception chain. Signing with a digital certificate that is outside its validity period fails unless allowExpired or allowNotYetValid is set; when one of them is set, the response additionally contains a 'Certificate warning: ...' line for each affected certificate.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1866,6 +1866,16 @@
               "null"
             ],
             "default": null
+          },
+          "allowExpired": {
+            "description": "Sign even if the certificate's validity period has already ended. Applies to type 'digital' only. Default false: signing with an expired certificate fails and no file is written. Set true only when that certificate must be used anyway - the document IS signed, but signature validators report such a signature as NOT valid.",
+            "type": "boolean",
+            "default": false
+          },
+          "allowNotYetValid": {
+            "description": "Sign even if the certificate's validity period has not started yet. Applies to type 'digital' only. Default false: signing with such a certificate fails and no file is written. Usually means the certificate was issued for a later date or the machine clock is wrong. Set true only when that certificate must be used anyway - the document IS signed, but signature validators report such a signature as NOT valid.",
+            "type": "boolean",
+            "default": false
           }
         },
         "required": [

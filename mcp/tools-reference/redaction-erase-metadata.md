@@ -7,7 +7,7 @@ description: "The redaction_erase_metadata tool of the GroupDocs.Total MCP serve
 keywords: redaction_erase_metadata MCP tool, GroupDocs.Total MCP, erase metadata fields AI agent, redact document properties MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

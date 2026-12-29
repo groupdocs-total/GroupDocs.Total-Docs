@@ -7,7 +7,7 @@ description: "The signature_search_text_signatures tool of the GroupDocs.Total M
 keywords: signature_search_text_signatures MCP tool, GroupDocs.Total MCP, find text signature PDF AI agent
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

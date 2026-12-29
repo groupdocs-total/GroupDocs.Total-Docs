@@ -62,7 +62,7 @@ The ones inside the **GroupDocs.Total for .NET** package it is built on — [`ge
 
 ## Why is there no `dnx` command for Total?
 
-Because there is no .NET tool package: the packed tool, with every bundled engine, is about 393 MiB — over nuget.org's 250 MB limit. Total ships **as a Docker image only**, on GHCR. See [MCP server for .NET]({{< ref "total/net/mcp/_index.md" >}}).
+Because there is no .NET tool package: the packed tool, with every bundled engine, is about 524 MiB — over nuget.org's 250 MB limit. Total ships **as a Docker image only**, on GHCR. See [MCP server for .NET]({{< ref "total/net/mcp/_index.md" >}}).
 
 ## Verifying an installation end-to-end
 

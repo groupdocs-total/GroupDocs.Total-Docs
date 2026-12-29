@@ -56,7 +56,7 @@ docker run --rm -i -v /path/to/documents:/data \
 ```yaml
 services:
   groupdocs-total:
-    image: ghcr.io/groupdocs-total/total-net-mcp:26.12.1
+    image: ghcr.io/groupdocs-total/total-net-mcp:26.12.3
     stdin_open: true
     volumes:
       - ./documents:/data

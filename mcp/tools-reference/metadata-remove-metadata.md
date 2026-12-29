@@ -7,7 +7,7 @@ description: "The metadata_remove_metadata tool of the GroupDocs.Total MCP serve
 keywords: metadata_remove_metadata MCP tool, GroupDocs.Total MCP, remove metadata AI agent, strip document properties MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

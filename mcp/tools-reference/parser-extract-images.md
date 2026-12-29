@@ -7,7 +7,7 @@ description: "The parser_extract_images tool of the GroupDocs.Total MCP server: 
 keywords: parser_extract_images MCP tool, GroupDocs.Total MCP, extract images from PDF AI agent, save embedded images MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

@@ -7,7 +7,7 @@ description: "The parser_extract_text tool of the GroupDocs.Total MCP server: ex
 keywords: parser_extract_text MCP tool, GroupDocs.Total MCP, extract text from PDF AI agent, read document text MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 
@@ -41,7 +41,10 @@ toc: True
 
 ## Result
 
-The text, inline. Long documents are truncated to keep the response manageable — ask for one `page` at a time. `No text could be extracted from this document.` for scans without a text layer: there is no OCR here.
+The text, inline. Long documents are truncated to keep the response manageable — ask for one `page` at a time.
+
+* **Pictures** (PNG, JPG, TIFF, BMP) are read with OCR.
+* **A scanned PDF** without a text layer returns no text. Convert it to `tiff` with [`conversion_convert`]({{< ref "total/mcp/tools-reference/conversion-convert.md" >}}), then read the TIFF file.
 
 Unlicensed, the response starts with an `[Evaluation mode]` line.
 

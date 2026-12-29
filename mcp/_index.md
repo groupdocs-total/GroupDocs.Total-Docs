@@ -20,7 +20,7 @@ docker run --rm -i -v $(pwd)/documents:/data \
 On **Linux**, add `--user "$(id -u):$(id -g)"` before the image name — the container runs as a non-root user, and without it the tools cannot write their output into a folder you own ([why]({{< ref "total/net/mcp/linux-installation.md" >}}#run-the-container-as-your-user)).
 
 {{< alert style="info" >}}
-**This product ships via Docker only.** The packed .NET tool, with every bundled engine, is about 393 MiB — over nuget.org's 250 MB package limit — so Total ships **as a Docker image on GHCR only**, and there is no `dnx` command for it. Every command in these pages reflects that. Details: [MCP server for .NET]({{< ref "total/net/mcp/_index.md" >}}).
+**This product ships via Docker only.** The packed .NET tool, with every bundled engine, is about 524 MiB — over nuget.org's 250 MB package limit — so Total ships **as a Docker image on GHCR only**, and there is no `dnx` command for it. Every command in these pages reflects that. Details: [MCP server for .NET]({{< ref "total/net/mcp/_index.md" >}}).
 {{< /alert >}}
 
 Then ask your agent, in plain language:
@@ -135,7 +135,7 @@ Exact config blocks for every client: [Register in AI clients]({{< ref "total/ne
 +--------------+        |  Watermark, ... engines  |        | ..._water-    |
                         |  in one process          |        | marked.pdf    |
                         +--------------------------+        +---------------+
-  nothing listens on a port; no network at runtime (except metered licensing)
+  nothing listens on a port; no network needed at runtime (except metered licensing)
 ```
 
 The server uses MCP's **local stdio transport**: your AI client starts the container as a child process and talks to it over standard input/output. Every engine runs **in that one process** — no inbound ports, no external endpoints, no telemetry. What stays local and what reaches your model provider: [On-premise architecture]({{< ref "total/mcp/use-cases/on-premise-document-processing.md" >}}).
@@ -147,7 +147,7 @@ The server uses MCP's **local stdio transport**: your AI client starts the conta
 | Prerequisites | Docker. No .NET SDK — the runtime is in the image |
 | Image | `ghcr.io/groupdocs-total/total-net-mcp` on [GHCR](https://github.com/orgs/groupdocs-total/packages/container/package/total-net-mcp) |
 | Architectures | linux/amd64 + linux/arm64 (Apple Silicon native) |
-| Size | about 515 MiB to download — pull it once, deliberately |
+| Size | about 645 MiB to download — pull it once, deliberately |
 | MCP Registry | [`io.github.groupdocs-total/groupdocs-total-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-total/groupdocs-total-mcp) |
 
 ## Resources

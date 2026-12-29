@@ -7,7 +7,7 @@ description: "The watermark_search_watermarks tool of the GroupDocs.Total MCP se
 keywords: watermark_search_watermarks MCP tool, GroupDocs.Total MCP, find watermark in PDF AI agent
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

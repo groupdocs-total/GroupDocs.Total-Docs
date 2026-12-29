@@ -7,7 +7,7 @@ description: "The signature_search_barcodes tool of the GroupDocs.Total MCP serv
 keywords: signature_search_barcodes MCP tool, GroupDocs.Total MCP, find barcode signature AI agent
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

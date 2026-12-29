@@ -12,7 +12,7 @@ toc: True
 Register the GroupDocs.Total MCP server in any AI client with the exact config file location and JSON block for each. **Restart the client** after any registration change.
 
 {{< alert style="info" >}}
-Every entry below uses **Docker**, because that is the only channel for this product. The packed .NET tool, with every bundled engine, is about 393 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it.
+Every entry below uses **Docker**, because that is the only channel for this product. The packed .NET tool, with every bundled engine, is about 524 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it.
 {{< /alert >}}
 
 ## One-click install
@@ -128,6 +128,6 @@ Register manually: Settings → Tools → AI Assistant → Model Context Protoco
 
 ## Pinning a version
 
-Replace `:latest` with `:26.12.1` in any entry above. Recommended for shared or committed configurations, so a new release cannot change behaviour under a running workflow.
+Replace `:latest` with `:26.12.3` in any entry above. Recommended for shared or committed configurations, so a new release cannot change behaviour under a running workflow.
 
 Ready-made config files for each client live in [`install/generated/`](https://github.com/groupdocs-total/GroupDocs.Total.Mcp/tree/main/install/generated) in the server repository.

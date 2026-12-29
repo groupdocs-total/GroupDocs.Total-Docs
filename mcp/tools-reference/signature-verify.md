@@ -7,7 +7,7 @@ description: "The signature_verify tool of the GroupDocs.Total MCP server: verif
 keywords: signature_verify MCP tool, GroupDocs.Total MCP, verify document signature AI agent, check signed PDF MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

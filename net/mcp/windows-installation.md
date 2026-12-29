@@ -21,12 +21,12 @@ docker run --rm -i -v C:/Docs:/data `
 Then register it in your AI client — [Register in AI clients]({{< ref "total/net/mcp/install-in-ai-clients.md" >}}) has the exact block per client — and restart the client.
 
 {{< alert style="info" >}}
-**Docker is the only channel for this product.** The packed .NET tool, with every bundled engine, is about 393 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it.
+**Docker is the only channel for this product.** The packed .NET tool, with every bundled engine, is about 524 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it.
 {{< /alert >}}
 
 ## Prerequisites
 
-Docker Desktop. **Start it once** after installing so it finishes its WSL2 first-run setup. No .NET SDK is required: the runtime and every native dependency live inside the image (about 515 MiB to download for 26.12.0 (517 MiB amd64, 513 MiB arm64) — pull it before your client first needs it).
+Docker Desktop. **Start it once** after installing so it finishes its WSL2 first-run setup. No .NET SDK is required: the runtime and every native dependency live inside the image (about 645 MiB to download for 26.12.3 (648 MiB amd64, 644 MiB arm64) — pull it before your client first needs it).
 
 ## Guided install
 

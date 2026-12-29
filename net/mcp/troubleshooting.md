@@ -14,7 +14,7 @@ Problems specific to running this server — which means **Docker problems**, si
 
 ## Why is there no `dnx` command for Total?
 
-The packed .NET tool, with every bundled engine, is about 393 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it. If you have seen `dnx GroupDocs.<Product>.Mcp --yes` in another GroupDocs MCP guide, that is correct for those products and does not apply here — the [list of all GroupDocs MCP servers]({{< ref "total/mcp/servers.md" >}}) shows each one's install command.
+The packed .NET tool, with every bundled engine, is about 524 MiB — over nuget.org's 250 MB package limit — so Total ships as a Docker image on GHCR, and `dnx` and `dotnet tool install` are not available for it. If you have seen `dnx GroupDocs.<Product>.Mcp --yes` in another GroupDocs MCP guide, that is correct for those products and does not apply here — the [list of all GroupDocs MCP servers]({{< ref "total/mcp/servers.md" >}}) shows each one's install command.
 
 ## Output files are not written (Linux)
 
@@ -50,7 +50,7 @@ docker run --rm --entrypoint ls \
 
 ## The first tool call is slow, or times out once and then works
 
-The image is about 515 MiB to download for 26.12.0 (517 MiB amd64, 513 MiB arm64), and on first use your client waits while Docker pulls it. Warm it once:
+The image is about 645 MiB to download for 26.12.3 (648 MiB amd64, 644 MiB arm64), and on first use your client waits while Docker pulls it. Warm it once:
 
 ```bash
 docker pull ghcr.io/groupdocs-total/total-net-mcp:latest
@@ -58,7 +58,7 @@ docker pull ghcr.io/groupdocs-total/total-net-mcp:latest
 
 ## Pinning a version
 
-`:latest` resolves to the newest release whenever the container starts. For shared or committed configurations, pin the tag — `ghcr.io/groupdocs-total/total-net-mcp:26.12.1`.
+`:latest` resolves to the newest release whenever the container starts. For shared or committed configurations, pin the tag — `ghcr.io/groupdocs-total/total-net-mcp:26.12.3`.
 
 ## Verifying an installation end-to-end
 

@@ -39,13 +39,13 @@ The commands and config snippets on this page are for the **.NET** build of the 
 +--------------+        |  Watermark, ... engines  |        | ..._water-    |
                         |  in one process          |        | marked.pdf    |
                         +--------------------------+        +---------------+
-  nothing listens on a port; no network at runtime (except metered licensing)
+  nothing listens on a port; no network needed at runtime (except metered licensing)
 ```
 
 * **Transport:** stdio to a child process — your AI client runs `docker run --rm -i …`. The server never listens on a network socket.
 * **One process, every engine:** conversion, comparison, redaction, signing, watermarking and the rest run inside the same container. A pipeline never hands a file to another service.
 * **Data path:** agent → local container → mounted folder. Outputs are written next to the inputs; nothing is transmitted anywhere.
-* **Network use:** only to pull the image from ghcr.io. At runtime the container makes no outbound calls, unless metered licensing is enabled.
+* **Network use:** only to pull the image from ghcr.io. At runtime the server needs no network, but two things can cause outbound calls: metered licensing reports usage, and page images, Markdown conversion and the redaction of HTML files load the pictures a document links to. `--network none` blocks both.
 * **Telemetry:** none.
 
 ## The part that still travels
@@ -77,12 +77,12 @@ docker run --rm -i --network none \
   -v /srv/case-2026-117:/data \
   -v /srv/licenses:/license:ro \
   -e GROUPDOCS_LICENSE_PATH=/license/GroupDocs.Total.lic \
-  ghcr.io/groupdocs-total/total-net-mcp:26.12.1
+  ghcr.io/groupdocs-total/total-net-mcp:26.12.3
 ```
 
 * **`--network none`** — the container cannot reach anything. It rules out metered licensing, so use a license file.
 * **Mount one folder per job**, not your home directory: the container sees what you give it and nothing else — a tighter boundary than a process running as your user.
-* **Pin the tag** (`:26.12.1`, not `:latest`) so a release cannot change behaviour under a running workflow.
+* **Pin the tag** (`:26.12.3`, not `:latest`) so a release cannot change behaviour under a running workflow.
 * **License read-only** at `/license`.
 * On Linux, run with `--user` matching the owner of the folder.
 

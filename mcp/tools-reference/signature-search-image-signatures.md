@@ -7,7 +7,7 @@ description: "The signature_search_image_signatures tool of the GroupDocs.Total 
 keywords: signature_search_image_signatures MCP tool, GroupDocs.Total MCP, find image signature PDF AI agent
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

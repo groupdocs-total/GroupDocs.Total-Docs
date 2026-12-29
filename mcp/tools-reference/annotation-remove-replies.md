@@ -7,7 +7,7 @@ description: "The annotation_remove_replies tool of the GroupDocs.Total MCP serv
 keywords: annotation_remove_replies MCP tool, GroupDocs.Total MCP, remove annotation replies AI agent, clean comment threads MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 

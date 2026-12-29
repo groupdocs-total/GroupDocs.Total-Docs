@@ -7,7 +7,7 @@ description: "The annotation_update_annotation tool of the GroupDocs.Total MCP s
 keywords: annotation_update_annotation MCP tool, GroupDocs.Total MCP, edit PDF annotation AI agent, update document comment MCP
 productName: GroupDocs.Total MCP Server
 generated: true
-serverVersion: 26.12.1
+serverVersion: 26.12.3
 toc: True
 ---
 
